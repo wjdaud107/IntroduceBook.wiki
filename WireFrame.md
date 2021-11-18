@@ -23,9 +23,9 @@
 </details>
 
 <details>
-<summary>게시글내용</summary>
+<summary>게시글내용 및 등록</summary>
 
-![게시글내용](https://user-images.githubusercontent.com/77868874/142453659-81303827-a504-4152-9b82-1b7cf9c016be.png)
+![게시글내용 및 등록](https://user-images.githubusercontent.com/77868874/142453659-81303827-a504-4152-9b82-1b7cf9c016be.png)
     
 </details>
 
